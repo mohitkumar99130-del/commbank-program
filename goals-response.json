@@ -1,0 +1,38 @@
+[
+  {
+    "id": "64b1234567890abcdef12345",
+    "name": "Holiday Fund",
+    "targetAmount": 5000,
+    "targetDate": "2025-12-01T00:00:00Z",
+    "balance": 1200.5,
+    "created": "2024-01-15T10:30:00Z",
+    "transactionIds": null,
+    "tagIds": null,
+    "userId": "64b0987654321fedcba09876",
+    "icon": "✈️"
+  },
+  {
+    "id": "64b9876543210fedcba98765",
+    "name": "Emergency Fund",
+    "targetAmount": 10000,
+    "targetDate": "2025-06-30T00:00:00Z",
+    "balance": 3500,
+    "created": "2024-02-01T08:00:00Z",
+    "transactionIds": null,
+    "tagIds": null,
+    "userId": "64b0987654321fedcba09876",
+    "icon": "🛡️"
+  },
+  {
+    "id": "64baaaaaaaaaaaaaaaaaaa01",
+    "name": "New Car",
+    "targetAmount": 20000,
+    "targetDate": "2026-03-01T00:00:00Z",
+    "balance": 5000,
+    "created": "2024-03-10T09:00:00Z",
+    "transactionIds": null,
+    "tagIds": null,
+    "userId": "64b0987654321fedcba09876",
+    "icon": "🚗"
+  }
+]
